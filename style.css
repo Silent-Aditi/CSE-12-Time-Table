@@ -1,0 +1,72 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(to right, #b3e5fc, #c8e6c9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+h2 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 14px;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+th {
+  background-color: #e0f7fa;
+  font-weight: bold;
+}
+
+.lunch {
+  background: #ffe0b2;
+  font-weight: bold;
+  transform: rotate(-90deg);
+  color: #333;
+  letter-spacing: 1px;
+}
+
+.lab { background: #ffcc80; }
+.math { background: #ffcc80; }
+.phy { background: #c5e1a5; }
+.ai { background: #fff59d; }
+.elec { background: #b3e5fc; }
+.dsa { background: #ffab91; }
+.evs { background: #81c784; color: white; }
+.web { background: #b0bec5; }
+.mentor { background: #e1bee7; }
+
+td {
+  transition: 0.3s;
+}
+td:hover {
+  background: #e0f2f1;
+  transform: scale(1.05);
+}
+
+.copyright {
+  margin-top: 15px;
+  font-size: 13px;
+  color: #555;
+}
